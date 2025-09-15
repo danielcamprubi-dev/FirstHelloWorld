@@ -1,0 +1,1 @@
+console.log("Hola mon! Aquest missatge ve des de Node.js");
